@@ -1,0 +1,7 @@
+queue_rules:
+  - name: db160rlabel
+    queue_conditions:
+      - base=main
+      - label=db160r-entry
+    merge_conditions:
+      - "check-success=db160r-gate"
